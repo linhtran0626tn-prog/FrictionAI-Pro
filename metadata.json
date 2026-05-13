@@ -1,0 +1,6 @@
+{
+  "name": "PhysicsLab AI: Friction Analysis",
+  "description": "AI-powered physics tool to analyze friction force from video motion tracking and experimental parameters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["computer-vision", "data-visualization", "physics-engine"]
+}
